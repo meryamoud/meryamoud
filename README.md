@@ -18,4 +18,4 @@ Software and AI Engineer who enjoys backend development and building useful AI f
 | Cloud & DevOps | GCP, AWS, Docker, Git |
 
 ## 🤝 Let's Connect
-[LinkedIn](https://linkedin.com/in/maryem-oudoud) · maryemoudoud@gmail.com
+[LinkedIn](https://linkedin.com/in/maryem-oudoud) 
