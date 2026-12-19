@@ -29,7 +29,7 @@ Software and AI Engineer with an engineering degree from IMT Nord Europe. I enjo
 
 **Cloud & DevOps**
 
-![DevOps](https://skillicons.dev/icons?i=gcp,aws,docker,git,gitlab)
+![DevOps](https://skillicons.dev/icons?i=gcp,docker,git,gitlab)
 
 **AI & LLMs**
 
@@ -41,8 +41,5 @@ Software and AI Engineer with an engineering degree from IMT Nord Europe. I enjo
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-## 🌍 Languages
-Arabic (native) · French (professional) · English (TOEIC 825/990) · Spanish (basic) · Chinese (HSK 1)
-
 ## 🤝 Let's Connect
-[LinkedIn](https://linkedin.com/in/maryem-oudoud) · [Email](mailto:maryemoudoud@gmail.com)
+[LinkedIn](https://linkedin.com/in/maryem-oudoud)
